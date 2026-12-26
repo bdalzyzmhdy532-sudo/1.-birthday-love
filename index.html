@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيد ميلادك يا حبيبتي ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: #fff;
+    font-family: Tahoma, Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --red: #ff1744;
+    --pink: #ff758f;
+}
+
+.page {
+    min-height: 100vh;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    animation: fade 0.7s ease;
+}
+
+.page.active {
+    display: flex;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    color: var(--red);
+    font-size: clamp(26px, 6vw, 38px);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--pink);
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 2.1;
+    color: #eee;
+}
+
+.heart {
+    font-size: 75px;
+    animation: beat 1.5s infinite;
+    margin-bottom: 20px;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+.card {
+    background: #151515;
+    border: 1px solid #ff174433;
+    padding: 25px;
+    border-radius: 25px;
+    max-width: 750px;
+    width: 100%;
+    box-shadow: 0 0 30px #ff174411;
+}
+
+.date {
+    color: var(--red);
+    font-size: 28px;
+    font-weight: bold;
+    margin: 20px;
+}
+
+button {
+    background: linear-gradient(135deg, #ff1744, #8b0000);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff174455;
+}
+
+.small {
+    color: #888;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff1744;
+    animation: floatUp 6s linear forwards;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- الصفحة الأولى -->
+
+<section class="page active" id="page1">
+
+    <div class="heart">❤️</div>
+
+    <h1>كل سنة وإنتِ طيبة يا حبيبتي</h1>
+
+    <p>
+        النهارده يوم مميز بالنسبالي<br>
+        عشان النهارده عيد ميلادك<br>
+        عيد ميلاد حد غالي عليّا أوي
+    </p>
+
+    <div class="date">1 / 1 🎂</div>
+
+    <p>
+        عملتلك حاجة صغيرة كده<br>
+        بس أتمنى تعجبك
+    </p>
+
+    <button onclick="nextPage(2)">
+        افتحي وشوفي ❤️
+    </button>
+
+</section>
+
+
+<!-- الصفحة التانية -->
+
+<section class="page" id="page2">
+
+    <div class="card">
+
+        <h1>كل سنة وإنتِ طيبة ❤️</h1>
+
+        <p>
+            كل سنة وإنتِ طيبة يا حبيبتي، وكل سنة وإنتِ مبسوطة
+            ودايمًا بخير.
+            <br><br>
+
+            بجد مش عارف أقولك إيه في يوم زي ده، بس أنا حابب
+            أقولك إنك من الناس اللي وجودها في حياتي بيفرق معايا
+            أوي، وإنك بقيتي حد غالي عندي بطريقة يمكن الكلام
+            لوحده مش كفاية يشرحها.
+            <br><br>
+
+            بحب كلامنا، وبحب تفاصيلنا، وبحب إننا نعرف نحكي
+            لبعض عن يومنا وعن أي حاجة بتحصل معانا.
+            <br><br>
+
+            وبتمنى إن السنة دي تكون أحلى سنة ليكي، وإنك تفرحي
+            فيها بكل حاجة نفسك فيها، وإن كل تعب تعبتيه تشوفي
+            نتيجته قدامك وتبقي فخورة بنفسك.
+            <br><br>
+
+            عايز أشوفك دايمًا مبسوطة، ومرتاحة، وضحكتك
+            موجودة، ومفيش حاجة مضايقاكي.
+            <br><br>
+
+            يمكن ساعات مبعرفش أعبّر كويس عن اللي جوايا،
+            بس صدقيني إنتِ غالية عندي، وأنا بفرح لما أشوفك
+            فرحانة، وبحب إن يومك يبقى حلو.
+            <br><br>
+
+            كل سنة وإنتِ في أحسن حال، وكل سنة وإنتِ بتحققي
+            حاجات حلوة، وكل سنة وإنتِ أقرب لكل حاجة نفسك فيها.
+            <br><br>
+
+            بحبك يا حبيبتي ❤️
+        </p>
+
+    </div>
+
+    <button onclick="nextPage(3)">
+        عندي دعوة ليكي ❤️
+    </button>
+
+</section>
+
+
+<!-- الصفحة التالتة -->
+
+<section class="page" id="page3">
+
+    <div class="card">
+
+        <h1>دعوة من قلبي ليكي ❤️</h1>
+
+        <p>
+            ربنا يوفقك في كل خطوة، ويكرمك ويحققلك كل اللي نفسك فيه.
+            <br><br>
+
+            ربنا يخليكي دايمًا ناجحة ومبسوطة، ويكتبلك الخير
+            في كل حاجة، ويبعد عنك أي زعل أو تعب.
+            <br><br>
+
+            ويا رب أشوفك أحسن مهندسة في الدنيا، وتبقي فخورة
+            بنفسك وبكل حاجة وصلتي ليها.
+            <br><br>
+
+            ربنا يريح بالك، ويفرح قلبك، ويخلي كل أيامك
+            أحلى من اللي قبلها.
+            <br><br>
+
+            وربنا يقدرني إني أكون سبب في فرحتك،
+            وأفضل أشوفك مبسوطة وناجحة.
+            <br><br>
+
+            ويا رب كل حاجة بتتمنيها تتحقق،
+            وكل حلم نفسك فيه يبقى حقيقة.
+            <br><br>
+
+            وربنا يديم بينا الحاجات الحلوة،
+            ويخلينا دايمًا سبب فرحة لبعض ❤️
+        </p>
+
+    </div>
+
+    <button onclick="nextPage(4)">
+        فاكرة يوم 11/11؟ ❤️
+    </button>
+
+</section>
+
+
+<!-- الصفحة الرابعة -->
+
+<section class="page" id="page4">
+
+    <div class="heart">💌</div>
+
+    <h1>11 / 11</h1>
+
+    <div class="card">
+
+        <h2>فاكرة اليوم ده؟</h2>
+
+        <p>
+            فاكرة يوم 11/11؟ اليوم اللي اتكلمنا فيه أول مرة
+            واتعرفنا على بعض.
+            <br><br>
+
+            مين كان يتخيل إن الكلام اللي بدأ في اليوم ده
+            هيوصلنا لكل الحاجات الحلوة اللي بينا دلوقتي؟
+            <br><br>
+
+            بجد اليوم ده ليه مكانة خاصة عندي، عشان هو
+            البداية بتاعتنا.
+            <br><br>
+
+            ومن وقتها وإنتِ بقيتي حد مهم في حياتي،
+            وحد بفرح بوجوده وبحب أشاركه تفاصيل يومي.
+            <br><br>
+
+            يمكن مكنتش أعرف وقتها إنك هتبقي غالية عليّا
+            بالشكل ده، بس أنا مبسوط إننا اتعرفنا،
+            ومبسوط بكل حاجة حلوة حصلت بينا.
+            <br><br>
+
+            وعشان كده 11/11 مش مجرد تاريخ بالنسبالي،
+            ده يوم بداية حكاية أنا بحبها ❤️
+        </p>
+
+    </div>
+
+    <button onclick="nextPage(5)">
+        آخر حاجة بقى ❤️
+    </button>
+
+</section>
+
+
+<!-- الصفحة الخامسة -->
+
+<section class="page" id="page5">
+
+    <div class="heart">❤️</div>
+
+    <h1>كل سنة وإنتِ طيبة يا أجمل حد</h1>
+
+    <div class="card">
+
+        <p>
+            أتمنى يومك يبقى حلو زيك، والسنة دي تكون مليانة
+            ضحك وفرحة ونجاح وحاجات حلوة كتير.
+            <br><br>
+
+            وعايزك تعرفي إنك حد مميز جدًا عندي،
+            وإن كل لحظة حلوة بينا بعتز بيها.
+            <br><br>
+
+            خليكي دايمًا زي ما إنتِ، بروحك الحلوة
+            وضحكتك وكل تفاصيلك اللي بحبها.
+            <br><br>
+
+            بحبك، وربنا يجعل كل أيامك أحلى،
+            ويكتبلك الخير في كل حاجة.
+            <br><br>
+
+            عيد ميلاد سعيد يا حبيبتي ❤️
+        </p>
+
+    </div>
+
+    <div class="date">1 / 1 🎂</div>
+
+    <button onclick="nextPage(1)">
+        نرجع من الأول ❤️
+    </button>
+
+    <p class="small">
+        معمول مخصوص ليكي ❤️
+    </p>
+
+</section>
+
+
+<script>
+
+function nextPage(pageNumber) {
+
+    document.querySelectorAll(".page").forEach(page => {
+        page.classList.remove("active");
+    });
+
+    document.getElementById("page" + pageNumber)
+        .classList.add("active");
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+
+// قلوب متحركة
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.innerHTML = Math.random() > 0.5 ? "❤️" : "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (Math.random() * 20 + 10) + "px";
+
+    heart.style.animationDuration =
+        (Math.random() * 3 + 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 7000);
+}
+
+setInterval(createHeart, 500);
+
+</script>
+
+</body>
+</html>
